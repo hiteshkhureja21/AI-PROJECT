@@ -13,6 +13,10 @@ def name():
 def password():
     return "A1B2W1"
 
+@app.route("/")
+def web(name):
+    return render_template("index.html",content=name)
+
 @app.route("/a")
 def web():
     return render_template("index.html")
